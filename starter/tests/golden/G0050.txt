@@ -1,0 +1,24 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0050  Pushpa Sundaram
+Centre : C01
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          391.64     70.64      2.13          11678.29
+Seedling          0.00         -         -              0.00
+Below-standard kg (included above): 0.00
+Shifts supplied: 20 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                          11678.29
+Regular supplier bonus                                195.82
+GROSS                                               11874.11
+Less: loan L0216                                      500.00
+Less: inputs on credit                               1450.00
+NET                                                  9924.11
+Rounding                                               -0.11
+AMOUNT PAID                                          9924.00
+Payment: Bank transfer to account ending 3319
+------------------------------------------------------------
+Carried forward to next cycle                           0.00
+Loan L0216 balance after this cycle                  4000.00

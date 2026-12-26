@@ -1,0 +1,25 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0730  Chitra Natarajan
+Centre : C03
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          123.08     67.03      2.31           3446.56
+Seedling          0.00         -         -              0.00
+Below-standard kg (included above): 0.00
+Shifts supplied: 8 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                           3446.56
+Regular supplier bonus                                  0.00
+GROSS                                                3446.56
+Less: opening carry-forward                          3010.00
+Less: loan L0222                                      436.56  (due 1000.00)
+Less: inputs on credit                                  0.00  (due 2900.00)
+NET                                                     0.00
+Rounding                                                0.00
+AMOUNT PAID                                             0.00
+Payment: Nothing to pay this cycle
+------------------------------------------------------------
+Carried forward to next cycle                        2900.00
+Loan L0222 balance after this cycle                  5563.44

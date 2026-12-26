@@ -1,0 +1,24 @@
+DEVAMALAI SMALL TEA GROWERS' CO-OPERATIVE (FICTIONAL)
+Payment statement 2026-11-C2  (11-11-2026 to 20-11-2026)
+------------------------------------------------------------
+Grower : G0526  Valli Palanisamy
+Centre : C02
+------------------------------------------------------------
+Leaf                Kg   Avg FLC Avg moist            Amount
+Clonal          279.45     68.93      2.03           7789.09
+Seedling        222.28     62.26      1.98           5421.38
+Below-standard kg (included above): 22.92
+Shifts supplied: 16 of 20 (bonus needs 16)
+------------------------------------------------------------
+Leaf value                                          13210.47
+Regular supplier bonus                                250.87
+GROSS                                               13461.34
+Less: share capital                                   150.00
+Less: loan L0212                                      650.00
+NET                                                 12661.34
+Rounding                                               -0.34
+AMOUNT PAID                                         12661.00
+Payment: Cash at centre C02
+------------------------------------------------------------
+Carried forward to next cycle                           0.00
+Loan L0212 balance after this cycle                     0.00

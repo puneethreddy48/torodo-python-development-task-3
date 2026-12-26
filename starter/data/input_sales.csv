@@ -1,0 +1,247 @@
+sale_id,date,grower_code,item,quantity,amount
+S30401,2026-11-04,G0106,Shade-tree saplings (bundle of 10),2,1960.00
+S30402,2026-11-04,G0247,Zinc sulphate 1 kg,3,285.00
+S30403,2026-11-04,G0418,Zinc sulphate 1 kg,3,285.00
+S30404,2026-11-04,G0479,Zinc sulphate 1 kg,1,95.00
+S30405,2026-11-04,G0606,Tea fertiliser 50 kg bag,3,4350.00
+S30406,2026-11-04,G0639,Tea fertiliser 50 kg bag,1,1450.00
+S30407,2026-11-04,G0741,Shade-tree saplings (bundle of 10),2,1960.00
+S30408,2026-11-04,G0741,Zinc sulphate 1 kg,3,285.00
+S30409,2026-11-04,G0747,Zinc sulphate 1 kg,5,475.00
+S30410,2026-11-05,G0047,Shade-tree saplings (bundle of 10),1,980.00
+S30411,2026-11-05,G0121,Tea fertiliser 50 kg bag,3,4350.00
+S30412,2026-11-05,G0599,Zinc sulphate 1 kg,4,380.00
+S30413,2026-11-05,G0759,Zinc sulphate 1 kg,4,380.00
+S30414,2026-11-05,G0809,Tea fertiliser 50 kg bag,3,4350.00
+S30415,2026-11-06,G0226,Zinc sulphate 1 kg,4,380.00
+S30416,2026-11-06,G0306,Tea fertiliser 50 kg bag,3,4350.00
+S30417,2026-11-06,G0383,Tea fertiliser 50 kg bag,1,1450.00
+S30418,2026-11-06,G0864,Tea fertiliser 50 kg bag,1,1450.00
+S30419,2026-11-07,G0018,Shade-tree saplings (bundle of 10),2,1960.00
+S30420,2026-11-07,G0104,Shade-tree saplings (bundle of 10),2,1960.00
+S30421,2026-11-07,G0168,Shade-tree saplings (bundle of 10),2,1960.00
+S30422,2026-11-07,G0264,Tea fertiliser 50 kg bag,3,4350.00
+S30423,2026-11-07,G0476,Tea fertiliser 50 kg bag,2,2900.00
+S30424,2026-11-07,G0492,Tea fertiliser 50 kg bag,3,4350.00
+S30425,2026-11-07,G0599,Shade-tree saplings (bundle of 10),1,980.00
+S30426,2026-11-07,G0611,Shade-tree saplings (bundle of 10),1,980.00
+S30427,2026-11-07,G0613,Zinc sulphate 1 kg,5,475.00
+S30428,2026-11-07,G0639,Zinc sulphate 1 kg,3,285.00
+S30429,2026-11-07,G0741,Tea fertiliser 50 kg bag,1,1450.00
+S30430,2026-11-07,G0753,Zinc sulphate 1 kg,5,475.00
+S30431,2026-11-07,G0758,Zinc sulphate 1 kg,3,285.00
+S30432,2026-11-07,G0819,Tea fertiliser 50 kg bag,2,2900.00
+S30433,2026-11-07,G0820,Shade-tree saplings (bundle of 10),1,980.00
+S30434,2026-11-07,G0869,Tea fertiliser 50 kg bag,3,4350.00
+S30435,2026-11-07,G0876,Shade-tree saplings (bundle of 10),2,1960.00
+S30436,2026-11-08,G0018,Shade-tree saplings (bundle of 10),2,1960.00
+S30437,2026-11-08,G0116,Zinc sulphate 1 kg,2,190.00
+S30438,2026-11-08,G0195,Zinc sulphate 1 kg,1,95.00
+S30439,2026-11-08,G0386,Tea fertiliser 50 kg bag,3,4350.00
+S30440,2026-11-08,G0443,Shade-tree saplings (bundle of 10),2,1960.00
+S30441,2026-11-08,G0502,Shade-tree saplings (bundle of 10),2,1960.00
+S30442,2026-11-08,G0715,Shade-tree saplings (bundle of 10),2,1960.00
+S30443,2026-11-08,G0740,Shade-tree saplings (bundle of 10),1,980.00
+S30444,2026-11-08,G0758,Tea fertiliser 50 kg bag,3,4350.00
+S30445,2026-11-09,G0350,Zinc sulphate 1 kg,3,285.00
+S30446,2026-11-09,G0379,Tea fertiliser 50 kg bag,1,1450.00
+S30447,2026-11-09,G0611,Zinc sulphate 1 kg,2,190.00
+S30448,2026-11-09,G0611,Zinc sulphate 1 kg,3,285.00
+S30449,2026-11-09,G0660,Shade-tree saplings (bundle of 10),1,980.00
+S30450,2026-11-09,G0890,Shade-tree saplings (bundle of 10),2,1960.00
+S30451,2026-11-10,G0350,Zinc sulphate 1 kg,4,380.00
+S30452,2026-11-10,G0367,Tea fertiliser 50 kg bag,3,4350.00
+S30453,2026-11-10,G0368,Tea fertiliser 50 kg bag,3,4350.00
+S30454,2026-11-10,G0369,Shade-tree saplings (bundle of 10),1,980.00
+S30455,2026-11-10,G0383,Shade-tree saplings (bundle of 10),1,980.00
+S30456,2026-11-10,G0553,Tea fertiliser 50 kg bag,3,4350.00
+S30457,2026-11-10,G0599,Shade-tree saplings (bundle of 10),1,980.00
+S30458,2026-11-10,G0660,Shade-tree saplings (bundle of 10),1,980.00
+S30459,2026-11-10,G0896,Shade-tree saplings (bundle of 10),1,980.00
+S30460,2026-11-11,G0104,Tea fertiliser 50 kg bag,1,1450.00
+S30461,2026-11-11,G0261,Shade-tree saplings (bundle of 10),2,1960.00
+S30462,2026-11-11,G0264,Zinc sulphate 1 kg,1,95.00
+S30463,2026-11-11,G0288,Tea fertiliser 50 kg bag,1,1450.00
+S30464,2026-11-11,G0367,Zinc sulphate 1 kg,1,95.00
+S30465,2026-11-11,G0367,Zinc sulphate 1 kg,3,285.00
+S30466,2026-11-11,G0372,Tea fertiliser 50 kg bag,3,4350.00
+S30467,2026-11-11,G0445,Tea fertiliser 50 kg bag,1,1450.00
+S30468,2026-11-11,G0472,Zinc sulphate 1 kg,4,380.00
+S30469,2026-11-11,G0480,Zinc sulphate 1 kg,4,380.00
+S30470,2026-11-11,G0606,Shade-tree saplings (bundle of 10),2,1960.00
+S30471,2026-11-11,G0739,Shade-tree saplings (bundle of 10),2,1960.00
+S30472,2026-11-11,G0756,Shade-tree saplings (bundle of 10),1,980.00
+S30473,2026-11-11,G0829,Shade-tree saplings (bundle of 10),2,1960.00
+S30474,2026-11-11,G0890,Shade-tree saplings (bundle of 10),1,980.00
+S30475,2026-11-12,G0183,Zinc sulphate 1 kg,2,190.00
+S30476,2026-11-12,G0470,Shade-tree saplings (bundle of 10),1,980.00
+S30477,2026-11-12,G0479,Tea fertiliser 50 kg bag,2,2900.00
+S30478,2026-11-12,G0479,Zinc sulphate 1 kg,3,285.00
+S30479,2026-11-12,G0525,Tea fertiliser 50 kg bag,3,4350.00
+S30480,2026-11-12,G0730,Tea fertiliser 50 kg bag,2,2900.00
+S30481,2026-11-12,G0759,Tea fertiliser 50 kg bag,2,2900.00
+S30482,2026-11-12,G0801,Zinc sulphate 1 kg,5,475.00
+S30483,2026-11-12,G0819,Zinc sulphate 1 kg,1,95.00
+S30484,2026-11-13,G0167,Tea fertiliser 50 kg bag,2,2900.00
+S30485,2026-11-13,G0288,Shade-tree saplings (bundle of 10),1,980.00
+S30486,2026-11-13,G0294,Tea fertiliser 50 kg bag,2,2900.00
+S30487,2026-11-13,G0311,Shade-tree saplings (bundle of 10),1,980.00
+S30488,2026-11-13,G0372,Tea fertiliser 50 kg bag,2,2900.00
+S30489,2026-11-13,G0380,Shade-tree saplings (bundle of 10),1,980.00
+S30490,2026-11-13,G0443,Zinc sulphate 1 kg,2,190.00
+S30491,2026-11-13,G0613,Zinc sulphate 1 kg,5,475.00
+S30492,2026-11-13,G0643,Shade-tree saplings (bundle of 10),2,1960.00
+S30493,2026-11-13,G0747,Zinc sulphate 1 kg,5,475.00
+S30494,2026-11-13,G0876,Shade-tree saplings (bundle of 10),2,1960.00
+S30495,2026-11-14,G0047,Shade-tree saplings (bundle of 10),1,980.00
+S30496,2026-11-14,G0256,Zinc sulphate 1 kg,3,285.00
+S30497,2026-11-14,G0311,Tea fertiliser 50 kg bag,1,1450.00
+S30498,2026-11-14,G0380,Shade-tree saplings (bundle of 10),2,1960.00
+S30499,2026-11-14,G0470,Shade-tree saplings (bundle of 10),2,1960.00
+S30500,2026-11-14,G0484,Tea fertiliser 50 kg bag,1,1450.00
+S30501,2026-11-14,G0580,Shade-tree saplings (bundle of 10),2,1960.00
+S30502,2026-11-14,G0603,Shade-tree saplings (bundle of 10),2,1960.00
+S30503,2026-11-14,G0643,Shade-tree saplings (bundle of 10),2,1960.00
+S30504,2026-11-14,G0747,Zinc sulphate 1 kg,5,475.00
+S30505,2026-11-14,G0809,Shade-tree saplings (bundle of 10),2,1960.00
+S30506,2026-11-14,G0829,Shade-tree saplings (bundle of 10),2,1960.00
+S30507,2026-11-14,G0876,Shade-tree saplings (bundle of 10),2,1960.00
+S30508,2026-11-15,G0034,Shade-tree saplings (bundle of 10),1,980.00
+S30509,2026-11-15,G0050,Tea fertiliser 50 kg bag,1,1450.00
+S30510,2026-11-15,G0063,Zinc sulphate 1 kg,2,190.00
+S30511,2026-11-15,G0156,Zinc sulphate 1 kg,4,380.00
+S30512,2026-11-15,G0195,Tea fertiliser 50 kg bag,1,1450.00
+S30513,2026-11-15,G0219,Shade-tree saplings (bundle of 10),2,1960.00
+S30514,2026-11-15,G0302,Zinc sulphate 1 kg,4,380.00
+S30515,2026-11-15,G0379,Tea fertiliser 50 kg bag,2,2900.00
+S30516,2026-11-15,G0432,Zinc sulphate 1 kg,2,190.00
+S30517,2026-11-15,G0502,Zinc sulphate 1 kg,2,190.00
+S30518,2026-11-15,G0588,Shade-tree saplings (bundle of 10),1,980.00
+S30519,2026-11-15,G0671,Tea fertiliser 50 kg bag,3,4350.00
+S30520,2026-11-15,G0697,Tea fertiliser 50 kg bag,2,2900.00
+S30521,2026-11-16,G0121,Zinc sulphate 1 kg,1,95.00
+S30522,2026-11-16,G0139,Shade-tree saplings (bundle of 10),2,1960.00
+S30523,2026-11-16,G0188,Shade-tree saplings (bundle of 10),2,1960.00
+S30524,2026-11-16,G0368,Zinc sulphate 1 kg,4,380.00
+S30525,2026-11-16,G0386,Tea fertiliser 50 kg bag,2,2900.00
+S30526,2026-11-16,G0398,Zinc sulphate 1 kg,1,95.00
+S30527,2026-11-16,G0410,Tea fertiliser 50 kg bag,3,4350.00
+S30528,2026-11-16,G0443,Tea fertiliser 50 kg bag,1,1450.00
+S30529,2026-11-16,G0484,Tea fertiliser 50 kg bag,1,1450.00
+S30530,2026-11-16,G0553,Tea fertiliser 50 kg bag,3,4350.00
+S30531,2026-11-16,G0553,Tea fertiliser 50 kg bag,1,1450.00
+S30532,2026-11-16,G0672,Zinc sulphate 1 kg,5,475.00
+S30533,2026-11-16,G0734,Tea fertiliser 50 kg bag,1,1450.00
+S30534,2026-11-16,G0737,Shade-tree saplings (bundle of 10),2,1960.00
+S30535,2026-11-16,G0838,Shade-tree saplings (bundle of 10),2,1960.00
+S30536,2026-11-17,G0167,Zinc sulphate 1 kg,2,190.00
+S30537,2026-11-17,G0195,Zinc sulphate 1 kg,4,380.00
+S30538,2026-11-17,G0226,Tea fertiliser 50 kg bag,2,2900.00
+S30539,2026-11-17,G0432,Tea fertiliser 50 kg bag,3,4350.00
+S30540,2026-11-17,G0445,Tea fertiliser 50 kg bag,3,4350.00
+S30541,2026-11-17,G0734,Tea fertiliser 50 kg bag,3,4350.00
+S30542,2026-11-17,G0739,Zinc sulphate 1 kg,4,380.00
+S30543,2026-11-17,G0814,Zinc sulphate 1 kg,5,475.00
+S30544,2026-11-17,G0820,Tea fertiliser 50 kg bag,3,4350.00
+S30545,2026-11-17,G0829,Shade-tree saplings (bundle of 10),2,1960.00
+S30546,2026-11-17,G0864,Shade-tree saplings (bundle of 10),1,980.00
+S30547,2026-11-17,G0896,Zinc sulphate 1 kg,1,95.00
+S30548,2026-11-18,G0010,Shade-tree saplings (bundle of 10),2,1960.00
+S30549,2026-11-18,G0010,Shade-tree saplings (bundle of 10),1,980.00
+S30550,2026-11-18,G0051,Zinc sulphate 1 kg,1,95.00
+S30551,2026-11-18,G0265,Tea fertiliser 50 kg bag,3,4350.00
+S30552,2026-11-18,G0372,Tea fertiliser 50 kg bag,2,2900.00
+S30553,2026-11-18,G0603,Shade-tree saplings (bundle of 10),2,1960.00
+S30554,2026-11-18,G0734,Shade-tree saplings (bundle of 10),2,1960.00
+S30555,2026-11-18,G0797,Zinc sulphate 1 kg,4,380.00
+S30556,2026-11-18,G0852,Tea fertiliser 50 kg bag,1,1450.00
+S30557,2026-11-19,G0194,Tea fertiliser 50 kg bag,2,2900.00
+S30558,2026-11-19,G0197,Zinc sulphate 1 kg,5,475.00
+S30559,2026-11-19,G0283,Zinc sulphate 1 kg,4,380.00
+S30560,2026-11-19,G0470,Shade-tree saplings (bundle of 10),2,1960.00
+S30561,2026-11-19,G0596,Shade-tree saplings (bundle of 10),1,980.00
+S30562,2026-11-19,G0650,Shade-tree saplings (bundle of 10),2,1960.00
+S30563,2026-11-19,G0838,Tea fertiliser 50 kg bag,2,2900.00
+S30564,2026-11-20,G0018,Shade-tree saplings (bundle of 10),1,980.00
+S30565,2026-11-20,G0051,Shade-tree saplings (bundle of 10),1,980.00
+S30566,2026-11-20,G0104,Shade-tree saplings (bundle of 10),1,980.00
+S30567,2026-11-20,G0116,Tea fertiliser 50 kg bag,3,4350.00
+S30568,2026-11-20,G0156,Tea fertiliser 50 kg bag,2,2900.00
+S30569,2026-11-20,G0283,Tea fertiliser 50 kg bag,2,2900.00
+S30570,2026-11-20,G0288,Zinc sulphate 1 kg,2,190.00
+S30571,2026-11-20,G0368,Tea fertiliser 50 kg bag,2,2900.00
+S30572,2026-11-20,G0383,Shade-tree saplings (bundle of 10),2,1960.00
+S30573,2026-11-20,G0476,Tea fertiliser 50 kg bag,2,2900.00
+S30574,2026-11-20,G0573,Zinc sulphate 1 kg,1,95.00
+S30575,2026-11-20,G0639,Shade-tree saplings (bundle of 10),1,980.00
+S30576,2026-11-20,G0650,Shade-tree saplings (bundle of 10),1,980.00
+S30577,2026-11-20,G0671,Zinc sulphate 1 kg,5,475.00
+S30578,2026-11-20,G0732,Tea fertiliser 50 kg bag,2,2900.00
+S30579,2026-11-20,G0737,Zinc sulphate 1 kg,2,190.00
+S30580,2026-11-20,G0780,Tea fertiliser 50 kg bag,2,2900.00
+S30581,2026-11-21,G0106,Shade-tree saplings (bundle of 10),2,1960.00
+S30582,2026-11-21,G0283,Tea fertiliser 50 kg bag,2,2900.00
+S30583,2026-11-21,G0306,Shade-tree saplings (bundle of 10),2,1960.00
+S30584,2026-11-21,G0350,Zinc sulphate 1 kg,4,380.00
+S30585,2026-11-21,G0445,Tea fertiliser 50 kg bag,2,2900.00
+S30586,2026-11-21,G0664,Zinc sulphate 1 kg,2,190.00
+S30587,2026-11-21,G0697,Shade-tree saplings (bundle of 10),2,1960.00
+S30588,2026-11-21,G0740,Tea fertiliser 50 kg bag,3,4350.00
+S30589,2026-11-21,G0758,Shade-tree saplings (bundle of 10),2,1960.00
+S30590,2026-11-21,G0781,Zinc sulphate 1 kg,5,475.00
+S30591,2026-11-21,G0852,Tea fertiliser 50 kg bag,1,1450.00
+S30592,2026-11-21,G0888,Tea fertiliser 50 kg bag,2,2900.00
+S30593,2026-11-22,G0034,Shade-tree saplings (bundle of 10),2,1960.00
+S30594,2026-11-22,G0050,Tea fertiliser 50 kg bag,1,1450.00
+S30595,2026-11-22,G0139,Tea fertiliser 50 kg bag,1,1450.00
+S30596,2026-11-22,G0247,Shade-tree saplings (bundle of 10),2,1960.00
+S30597,2026-11-22,G0265,Shade-tree saplings (bundle of 10),2,1960.00
+S30598,2026-11-22,G0418,Zinc sulphate 1 kg,3,285.00
+S30599,2026-11-22,G0502,Zinc sulphate 1 kg,2,190.00
+S30600,2026-11-22,G0588,Shade-tree saplings (bundle of 10),2,1960.00
+S30601,2026-11-22,G0739,Tea fertiliser 50 kg bag,2,2900.00
+S30602,2026-11-22,G0753,Shade-tree saplings (bundle of 10),2,1960.00
+S30603,2026-11-22,G0781,Shade-tree saplings (bundle of 10),2,1960.00
+S30604,2026-11-22,G0809,Shade-tree saplings (bundle of 10),2,1960.00
+S30605,2026-11-22,G0852,Shade-tree saplings (bundle of 10),2,1960.00
+S30606,2026-11-23,G0010,Zinc sulphate 1 kg,2,190.00
+S30607,2026-11-23,G0051,Zinc sulphate 1 kg,1,95.00
+S30608,2026-11-23,G0239,Tea fertiliser 50 kg bag,1,1450.00
+S30609,2026-11-23,G0247,Tea fertiliser 50 kg bag,2,2900.00
+S30610,2026-11-23,G0294,Zinc sulphate 1 kg,3,285.00
+S30611,2026-11-23,G0386,Shade-tree saplings (bundle of 10),1,980.00
+S30612,2026-11-23,G0398,Zinc sulphate 1 kg,3,285.00
+S30613,2026-11-23,G0410,Zinc sulphate 1 kg,5,475.00
+S30614,2026-11-23,G0418,Zinc sulphate 1 kg,4,380.00
+S30615,2026-11-23,G0603,Shade-tree saplings (bundle of 10),2,1960.00
+S30616,2026-11-23,G0746,Tea fertiliser 50 kg bag,3,4350.00
+S30617,2026-11-23,G0896,Shade-tree saplings (bundle of 10),1,980.00
+S30618,2026-11-24,G0116,Shade-tree saplings (bundle of 10),2,1960.00
+S30619,2026-11-24,G0167,Shade-tree saplings (bundle of 10),1,980.00
+S30620,2026-11-24,G0197,Shade-tree saplings (bundle of 10),2,1960.00
+S30621,2026-11-24,G0226,Zinc sulphate 1 kg,3,285.00
+S30622,2026-11-24,G0302,Tea fertiliser 50 kg bag,3,4350.00
+S30623,2026-11-24,G0441,Tea fertiliser 50 kg bag,2,2900.00
+S30624,2026-11-24,G0441,Tea fertiliser 50 kg bag,2,2900.00
+S30625,2026-11-24,G0645,Shade-tree saplings (bundle of 10),1,980.00
+S30626,2026-11-24,G0781,Shade-tree saplings (bundle of 10),2,1960.00
+S30627,2026-11-25,G0063,Tea fertiliser 50 kg bag,2,2900.00
+S30628,2026-11-25,G0121,Zinc sulphate 1 kg,2,190.00
+S30629,2026-11-25,G0139,Shade-tree saplings (bundle of 10),1,980.00
+S30630,2026-11-25,G0156,Zinc sulphate 1 kg,4,380.00
+S30631,2026-11-25,G0239,Tea fertiliser 50 kg bag,2,2900.00
+S30632,2026-11-25,G0294,Shade-tree saplings (bundle of 10),1,980.00
+S30633,2026-11-25,G0622,Shade-tree saplings (bundle of 10),2,1960.00
+S30634,2026-11-25,G0660,Shade-tree saplings (bundle of 10),2,1960.00
+S30635,2026-11-25,G0740,Shade-tree saplings (bundle of 10),2,1960.00
+S30636,2026-11-25,G0797,Tea fertiliser 50 kg bag,2,2900.00
+S30637,2026-11-25,G0797,Tea fertiliser 50 kg bag,1,1450.00
+S30638,2026-11-25,G0814,Zinc sulphate 1 kg,4,380.00
+S30639,2026-11-25,G0820,Shade-tree saplings (bundle of 10),1,980.00
+S30640,2026-11-25,G0869,Tea fertiliser 50 kg bag,3,4350.00
+S30641,2026-11-26,G0380,Zinc sulphate 1 kg,3,285.00
+S30642,2026-11-26,G0398,Shade-tree saplings (bundle of 10),1,980.00
+S30643,2026-11-26,G0612,Shade-tree saplings (bundle of 10),1,980.00
+S30644,2026-11-26,G0613,Shade-tree saplings (bundle of 10),1,980.00
+S30645,2026-11-26,G0756,Tea fertiliser 50 kg bag,3,4350.00
+S30646,2026-11-26,G0869,Tea fertiliser 50 kg bag,2,2900.00

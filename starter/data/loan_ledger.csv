@@ -1,0 +1,29 @@
+loan_id,grower_code,purpose,instalment,balance_before_cycle
+L0201,G0613,Replanting,1450.00,20450.00
+L0202,G0810,Pruning machine,900.00,275.00
+L0203,G0759,Leaf shed repair,1450.00,13200.00
+L0204,G0256,Pruning machine,600.00,5650.00
+L0205,G0780,Leaf shed repair,700.00,5850.00
+L0206,G0737,Replanting,550.00,8400.00
+L0207,G0890,Replanting,900.00,275.00
+L0208,G0542,Power sprayer,1450.00,3150.00
+L0209,G0790,Power sprayer,1450.00,4350.00
+L0210,G0479,Power sprayer,1050.00,3400.00
+L0211,G0502,Leaf shed repair,500.00,8150.00
+L0212,G0526,Replanting,1200.00,650.00
+L0213,G0883,Power sprayer,400.00,6550.00
+L0214,G0306,Power sprayer,1000.00,6000.00
+L0215,G0225,Power sprayer,600.00,7200.00
+L0216,G0050,Power sprayer,500.00,4500.00
+L0217,G0398,Leaf shed repair,400.00,3600.00
+L0218,G0386,Power sprayer,850.00,12750.00
+L0219,G0195,Pruning machine,600.00,6600.00
+L0220,G0418,Power sprayer,600.00,0.00
+L0221,G0650,Leaf shed repair,1450.00,19000.00
+L0222,G0730,Leaf shed repair,1000.00,6000.00
+L0223,G0492,Pruning machine,300.00,4150.00
+L0224,G0086,Replanting,750.00,5250.00
+L0225,G0538,Leaf shed repair,400.00,7350.00
+L0226,G0476,Pruning machine,1200.00,13350.00
+L0227,G0737,Pruning machine,400.00,2800.00
+L0228,G0753,Power sprayer,1000.00,7000.00
